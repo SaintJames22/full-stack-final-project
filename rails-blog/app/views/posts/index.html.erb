@@ -1,0 +1,13 @@
+<h1>Blog Posts</h1>
+<%= link_to "New Post", new_post_path %>
+
+<% @posts.each do |post| %>
+  <article>
+    <h2><%= link_to post.title, post %></h2>
+    <p>By <%= post.author %> | <%= post.created_at.strftime("%b %d, %Y") %></p>
+    <p><%= truncate(post.body, length: 120) %></p>
+    <%= link_to "Edit", edit_post_path(post) %> |
+    <%= button_to "Delete", post, method: :delete, data: { confirm: "Delete this post?" } %>
+  </article>
+  <hr>
+<% end %>

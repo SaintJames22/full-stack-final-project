@@ -1,0 +1,14 @@
+.env
+*.env
+.env.*
+config/master.key
+config/credentials/*.key
+*.pem
+rails-blog/log/*
+rails-blog/tmp/*
+rails-blog/storage/*
+rails-blog/vendor/bundle
+angular-app/node_modules/
+angular-app/dist/
+angular-app/.angular/
+.DS_Store
